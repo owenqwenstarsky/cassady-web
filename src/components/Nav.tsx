@@ -3,6 +3,7 @@ import { motion } from "motion/react";
 import { Github, Menu, X } from "lucide-react";
 
 import { Button } from "@/components/ui/button";
+import { LINKS } from "@/lib/links";
 import { cn } from "@/lib/utils";
 
 const links = [
@@ -60,13 +61,13 @@ export function Nav() {
 
         <div className="hidden items-center gap-3 md:flex">
           <Button asChild variant="ghost" size="sm">
-            <a href="#" aria-label="GitHub">
+            <a href={LINKS.github} aria-label="GitHub">
               <Github className="h-4 w-4" />
               <span>0.1k</span>
             </a>
           </Button>
           <Button asChild variant="outline" size="sm">
-            <a href="#">npm</a>
+            <a href={LINKS.npm}>npm</a>
           </Button>
         </div>
 
@@ -94,10 +95,10 @@ export function Nav() {
             ))}
             <div className="mt-2 flex gap-3">
               <Button asChild variant="outline" size="sm" className="flex-1">
-                <a href="#">GitHub</a>
+                <a href={LINKS.github}>GitHub</a>
               </Button>
               <Button asChild variant="default" size="sm" className="flex-1">
-                <a href="#">npm</a>
+                <a href={LINKS.npm}>npm</a>
               </Button>
             </div>
           </nav>

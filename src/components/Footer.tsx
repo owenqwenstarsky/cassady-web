@@ -1,4 +1,6 @@
-import { Github, Twitter, FileText } from "lucide-react";
+import { FileText, Github } from "lucide-react";
+
+import { LINKS } from "@/lib/links";
 
 const columns = [
   {
@@ -7,26 +9,21 @@ const columns = [
       { label: "Features", href: "#features" },
       { label: "How it works", href: "#how" },
       { label: "FAQ", href: "#faq" },
-      { label: "Changelog", href: "#" },
+      { label: "Changelog", href: LINKS.changelog },
     ],
   },
   {
     heading: "resources",
     links: [
-      { label: "Docs", href: "#" },
-      { label: "npm package", href: "#" },
-      { label: "GitHub", href: "#" },
-      { label: "Report a bug", href: "#" },
+      { label: "Docs", href: LINKS.docs },
+      { label: "npm package", href: LINKS.npm },
+      { label: "GitHub", href: LINKS.github },
+      { label: "Report a bug", href: LINKS.issues },
     ],
   },
   {
     heading: "connect",
-    links: [
-      { label: "Twitter / X", href: "#" },
-      { label: "Discord", href: "#" },
-      { label: "Blog", href: "#" },
-      { label: "Contact", href: "#" },
-    ],
+    links: [{ label: "Contact", href: LINKS.issues }],
   },
 ];
 
@@ -52,21 +49,14 @@ export function Footer() {
             </p>
             <div className="mt-5 flex gap-2">
               <a
-                href="#"
+                href={LINKS.github}
                 aria-label="GitHub"
                 className="flex h-8 w-8 items-center justify-center border border-[var(--color-line)] text-[var(--color-fg-muted)] transition-colors hover:border-[var(--color-accent)]/50 hover:text-[var(--color-accent)]"
               >
                 <Github className="h-4 w-4" />
               </a>
               <a
-                href="#"
-                aria-label="Twitter"
-                className="flex h-8 w-8 items-center justify-center border border-[var(--color-line)] text-[var(--color-fg-muted)] transition-colors hover:border-[var(--color-accent)]/50 hover:text-[var(--color-accent)]"
-              >
-                <Twitter className="h-4 w-4" />
-              </a>
-              <a
-                href="#"
+                href={LINKS.docs}
                 aria-label="Docs"
                 className="flex h-8 w-8 items-center justify-center border border-[var(--color-line)] text-[var(--color-fg-muted)] transition-colors hover:border-[var(--color-accent)]/50 hover:text-[var(--color-accent)]"
               >

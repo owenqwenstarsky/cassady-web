@@ -3,6 +3,7 @@ import { ArrowRight, BookOpen } from "lucide-react";
 
 import { Button } from "@/components/ui/button";
 import { InstallCommand } from "@/components/InstallCommand";
+import { LINKS } from "@/lib/links";
 
 const reveal = {
   hidden: { opacity: 0, y: 18 },
@@ -94,7 +95,7 @@ export function Hero() {
               </a>
             </Button>
             <Button asChild size="lg" variant="outline">
-              <a href="#">
+              <a href={LINKS.docs}>
                 <BookOpen className="h-4 w-4" /> Read the docs
               </a>
             </Button>
